@@ -56,3 +56,9 @@ doComplexThings(&retry.CountStrategy{Tries: 3})
 doComplexThings(&retry.MaximumTimeStrategy{Duration: 10 * time.Second})
 ```
 
+
+## License
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+Licensed under the [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE).
